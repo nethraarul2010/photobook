@@ -41,7 +41,7 @@ PAGES = [
     },
         {
         "type": "photo",
-        "file": "remember.jpg",
+        "file": "remember.JPG",
         "caption": "Remember this day? We do. ❤️",
     },
     {
@@ -56,7 +56,7 @@ PAGES = [
     },
     {
         "type": "photo",
-        "file": "fun.jpg",
+        "file": "fun.JPG",
         "caption": "That trip where we said everything we'd been holding in 🌄",
     },
 
